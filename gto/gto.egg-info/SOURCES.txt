@@ -1,0 +1,5 @@
+setup.py
+gto.egg-info/PKG-INFO
+gto.egg-info/SOURCES.txt
+gto.egg-info/dependency_links.txt
+gto.egg-info/top_level.txt
