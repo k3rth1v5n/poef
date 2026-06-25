@@ -1,2 +1,5 @@
 scenereplica_data/
 _pycache__/
+.vscode/
+*.py[cod]
+*$py.class
